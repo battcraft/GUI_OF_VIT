@@ -1,0 +1,7 @@
+{
+  "name": "VoltMaster Pro",
+  "description": "A high-performance AC voltage monitoring and analysis dashboard featuring real-time data visualization and AI-powered electrical health diagnostics.",
+  "requestFramePermissions": [
+    "serial"
+  ]
+}
